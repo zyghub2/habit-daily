@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-04",
+  "ja": {
+    "kind": "名段",
+    "title": "智（ち）に働け（はたらけ）ば角（かど）が立つ（たつ）",
+    "text": "山路（やまみち）を登り（のぼり）ながら、こう考え（かんがえ）た。\n智（ち）に働け（はたらけ）ば角（かど）が立つ（たつ）。情（じょう）に棹させ（さおさせ）ば流さ（ながさ）れる。意地（いじ）を通せ（とおせ）ば窮屈（きゅうくつ）だ。とかくに人（ひと）の世（よ）は住み（すみ）にくい。",
+    "source": "夏目漱石『草枕』（1906）冒頭",
+    "translation": "一边走着山路，一边这样想：太讲理，就会与人生出棱角；太顺着感情，就会被情绪带着走；凡事都要坚持己见，日子又会过得很憋屈。总之，人世间不太好住。",
+    "note": "「情（じょう）に棹さす（さおさす）」原意是顺着水流撑篙、顺势而行，常被误用成「逆流而行」。前三句结构对仗（〜ば〜），是日本人最熟悉的开头之一，整段背下来约 20 秒。",
+    "grammar": {
+      "pattern": "〜をよそに",
+      "meaning": "不顾……、无视……（周围的担心、反对、喧闹等），书面语。前面接名词，多为「心配（しんぱい）・反対（はんたい）・期待（きたい）・喧騒（けんそう）」等。",
+      "examples": [
+        "家族（かぞく）の心配（しんぱい）をよそに、彼（かれ）は一人（ひとり）で冬山（ふゆやま）に登った（のぼった）。（不顾家人的担心，他一个人去爬了冬天的山。）",
+        "住民（じゅうみん）の反対（はんたい）をよそに、工事（こうじ）は予定通り（よていどおり）進め（すすめ）られた。（无视居民的反对，工程照计划推进。）",
+        "周囲（しゅうい）の喧騒（けんそう）をよそに、猫（ねこ）は日なた（ひなた）で眠って（ねむって）いる。（不管周围多吵，猫在阳光下睡着。）"
+      ]
+    }
+  },
+  "zh": {
+    "title": "上善若水",
+    "text": "上善若水。水善利万物而不争，处众人之所恶，故几于道。\n居善地，心善渊，与善仁，言善信，正善治，事善能，动善时。\n夫唯不争，故无尤。",
+    "source": "《道德经》第八章",
+    "translation": "最高的善像水一样。水滋养万物却不与之相争，停留在众人都不愿待的低处，所以最接近于「道」。居处善于选择地方，心胸善于保持沉静深远，待人善于真诚仁爱，说话善于守信，为政善于治理，做事善于发挥所长，行动善于把握时机。正因为不争，所以没有过失和怨尤。",
+    "note": "七个「善」字句是全章的骨架，可以按「地、渊、仁、信、治、能、时」七个字来记。核心是「不争」——不是消极退让，而是像水一样顺势而为。"
+  },
+  "en": {
+    "topic": "Winter comfort food",
+    "intro": "It's getting cold — a perfect, low-stakes topic for small talk with coworkers or friends.",
+    "openers": [
+      "What's your go-to meal when it gets this cold?",
+      "Are you more of a soup person or a hot-pot person in winter?",
+      "Is there a winter dish that reminds you of home?"
+    ],
+    "phrases": [
+      "It really hits the spot. — 正合心意、吃得很满足",
+      "I could eat this every day. — 我能天天吃",
+      "It warms you up from the inside. — 从里到外都暖和",
+      "That's my guilty pleasure. — 那是我的「罪恶快乐」",
+      "I've been craving ~ lately. — 最近特别想吃～"
+    ],
+    "dialogue": [
+      "A: It's freezing today. What are you having for dinner?",
+      "B: Probably nabe. Nothing beats a hot pot on a night like this.",
+      "A: Oh, nice. What do you put in yours?",
+      "B: Just tofu, napa cabbage and some pork. Simple, but it really hits the spot.",
+      "A: Now I'm craving it too!"
+    ]
+  },
+  "neijing": {
+    "index": 1,
+    "total": 162,
+    "chapter": "素问 · 上古天真论篇第一",
+    "text": "上古之人，其知道者，法于阴阳，和于术数，食饮有节，起居有常，不妄作劳，故能形与神俱，而尽终其天年，度百岁乃去。",
+    "translation": "上古时代懂得养生之道的人，效法天地阴阳的变化，调和各种养生方法；饮食有节制，作息有规律，不过度劳累，所以身体和精神都健旺协调，能活完自然的寿命，过了百岁才离世。",
+    "points": [
+      "养生总纲五句：法于阴阳、和于术数、食饮有节、起居有常、不妄作劳。",
+      "「形与神俱」：身体（形）与精神（神）要同时照顾，缺一不可。",
+      "本篇是《黄帝内经》第一篇，奠定了全书「治未病」、重视日常养护的基调。"
+    ],
+    "practice": "今晚试着和昨天同一时间上床——「起居有常」从固定作息开始。"
+  }
+}
