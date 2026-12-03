@@ -1,0 +1,43 @@
+name: daily-recommendation
+
+on:
+  schedule:
+    - cron: "47 21 * * *"   # 每天 06:47 JST（= 21:47 UTC）
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "今天已生成也强制重新生成"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 20
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install anthropic
+      - name: Generate daily.json
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FORCE: ${{ inputs.force && '1' || '0' }}
+        run: python scripts/generate.py
+      - name: Commit & push
+        run: |
+          if git diff --quiet -- daily.json; then echo "no change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add daily.json
+          git commit -m "daily: $(TZ=Asia/Tokyo date +%F)"
+          git push
