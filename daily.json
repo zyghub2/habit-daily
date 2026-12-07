@@ -1,1 +1,23 @@
-{"date": "2026-12-07", "items": [{"name": "每天读书三十分钟", "cat": "学习", "desc": "今天放下手机，留出至少30分钟读纸质书或长文章（书、报纸、杂志都行），读完可以随手记一两句感想，做到就打卡。", "why": "人物：12月3日 Fox News 盘点了巴菲特到96岁仍头脑敏锐的习惯，其中之一是每天大量阅读、勤写作、远离数字干扰——他把大半个工作日花在读报纸和公司报告上，办公桌上没有电脑；长寿研究者 Dan Buettner 引用多项研究称，每天读书30到60分钟的人患痴呆的风险约低三成（属观察性关联，不能证明因果）。", "source": "Fox News", "url": "https://www.foxnews.com/health/how-warren-buffett-stayed-mentally-sharp-age-96-according-experts", "tag": "人物访谈"}]}
+{
+ "date": "2026-12-08",
+ "items": [
+  {
+   "name": "吃饭时不看手机",
+   "cat": "数字健康",
+   "desc": "今天至少有一顿饭把手机放到够不着的地方、关掉视频，专心吃饭，留意食物的味道和自己吃到几分饱，做到就打卡。",
+   "why": "热点：12月4日韩国《首尔经济》报道，西交利物浦大学研究者在《International Journal of Eating Disorders》发表研究，追踪275名大学生一周内每顿饭后的情况，发现吃饭时看屏幕越多，对味道、饥饱信号的感知越迟钝，之后的餐次里节食冲动和暴食经历也更多（属观察性研究，不能证明因果）。",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/business/2026/12/04/phones-at-the-table-linked-to-binge-eating-study-finds",
+   "tag": "热点话题"
+  },
+  {
+   "name": "运动零食三次",
+   "cat": "运动",
+   "desc": "今天在日常空档里穿插至少3次短时运动（每次几十秒到10分钟：深蹲、提哑铃、爬楼梯、原地高抬腿都行），凑够3次就打卡。",
+   "why": "人物：12月7日 Woman & Home 报道，英国 BBC《The One Show》主持人 Alex Jones 说自己没有私教，而是靠“运动零食”保持体能——在送孩子上学前的忙碌间隙拿哑铃做几组，再加上和家人遛狗长走；文章引用《Frontiers in Cardiovascular Medicine》的综述称，这种碎片化运动有助改善心肺耐力、血压和体脂。",
+   "source": "Woman & Home",
+   "url": "https://www.womanandhome.com/health-wellbeing/health-wellbeing-news/alex-jones-exercise-habit/",
+   "tag": "人物访谈"
+  }
+ ]
+}
