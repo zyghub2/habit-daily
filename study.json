@@ -1,65 +1,65 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "ja": {
-  "kind": "名段",
-  "title": "世（よ）は定め（さだめ）なきこそいみじけれ",
-  "text": "あだし野（あだしの）の露（つゆ）消ゆる（きゆる）時（とき）なく、鳥部山（とりべやま）の煙（けぶり）立ち去ら（たちさら）でのみ住み果つる（すみはつる）習ひ（ならい）ならば、いかにもののあはれもなからん。世（よ）は定め（さだめ）なきこそいみじけれ。命（いのち）あるものを見る（みる）に、人（ひと）ばかり久しき（ひさしき）はなし。",
-  "source": "兼好法師（けんこうほうし）『徒然草（つれづれぐさ）』第七段（1330年頃）",
-  "translation": "如果化野的露水永不消散，鸟部山的火葬青烟永不飘散，人能一直活下去、永不终结，那世间还有什么“物哀”可言呢？正因为世事无常，才显得珍贵美好。看看世上有生命的东西，没有比人活得更长久的了。",
-  "note": "这是『徒然草（つれづれぐさ）』中阐述无常观最著名的一段。「あだし野（あだしの）」是京都西北的墓地，「鳥部山（とりべやま）」是京都东山的火葬场，二者都是死亡的象征；兼好用“露水不消、青烟不散”的假设反问，得出“正因无常才可贵”的结论，与年末回顾一年的心境很契合。「立ち去ら（たちさら）で」的「で」是古文的否定接续，意为“不……而”；「なからん」＝现代语「ないだろう」；「こそ〜いみじけれ」是係り結び（かかりむすび），「こそ」要求句末用已然形，所以是「いみじけれ」而不是「いみじ」。易错读音：「煙（けぶり）」古文多读けぶり；「習ひ（ならい）」按现代假名读ならい；「久しき（ひさしき）」不读きゅうしき。",
+  "kind": "名言",
+  "title": "人生（じんせい）は一箱（ひとはこ）のマッチ",
+  "text": "人生（じんせい）は一箱（ひとはこ）のマッチに似て（にて）いる。重大（じゅうだい）に扱う（あつかう）のは莫迦莫迦しい（ばかばかしい）。重大（じゅうだい）に扱わ（あつかわ）なければ危険（きけん）である。",
+  "source": "芥川龍之介（あくたがわりゅうのすけ）『侏儒の言葉（しゅじゅのことば）』（1923–1927）",
+  "translation": "人生就像一盒火柴。郑重其事地对待它未免可笑；可若不郑重对待，又很危险。",
+  "note": "『侏儒の言葉（しゅじゅのことば）』是芥川晚年在杂志『文藝春秋（ぶんげいしゅんじゅう）』上连载的箴言集，以短小、反讽的警句见长。这一则用“火柴”作比：火柴平凡廉价，却能引火成灾，恰好道出人生既不必过分沉重、又不可掉以轻心的两面性。前后两句用「重大（じゅうだい）に扱う（あつかう）」的肯定与否定形式对举，形成悖论式的修辞。原文为旧假名「マツチ」「似て（にて）ゐる」「扱ふ（あつかう）」「危險（きけん）」，此处按现代写法。易错读音：「一箱（ひとはこ）」不读「いっぱこ」；「莫迦莫迦しい（ばかばかしい）」是「馬鹿馬鹿しい（ばかばかしい）」的另一种汉字写法。",
   "grammar": {
-   "pattern": "〜にかこつけて",
-   "meaning": "“借口……”“以……为由（名义）”，表示把某件事当作借口或幌子，去做另一件真正想做的事，常带说话人的批评或自嘲语气。接续：名詞（めいし）＋にかこつけて。与「〜を口実（こうじつ）に」意思相近，但更书面。",
+   "pattern": "〜といえども",
+   "meaning": "“即使是……也”“虽说……但”。先承认某个前提，再说出与之相反或不受其影响的结论，书面语色彩浓。接续：名词／动词・形容词普通形＋といえども，后项常接「〜ない」「〜なければならない」等。",
    "examples": [
-    "出張（しゅっちょう）にかこつけて、故郷（ふるさと）の友人（ゆうじん）に会い（あい）に行っ（いっ）た。（借着出差的名义，去见了老家的朋友。）",
-    "彼（かれ）は忙しさ（いそがしさ）にかこつけて、年末（ねんまつ）の大掃除（おおそうじ）を少し（すこし）も手伝わ（てつだわ）ない。（他以忙为借口，年底大扫除一点儿也不帮忙。）",
-    "忘年会（ぼうねんかい）にかこつけて、日頃（ひごろ）の不満（ふまん）を上司（じょうし）にぶつける人（ひと）もいる。（也有人借着忘年会，把平日的不满一股脑儿冲上司发泄出来。）"
+    "子供（こども）といえども、ルールは守ら（まもら）なければならない。（即使是孩子，也必须遵守规则。）",
+    "冬（ふゆ）といえども、この地方（ちほう）では雪（ゆき）がほとんど降ら（ふら）ない。（虽说是冬天，这个地方几乎不下雪。）",
+    "専門家（せんもんか）といえども、すべてを知って（しって）いるわけではない。（即便是专家，也并非无所不知。）"
    ]
   }
  },
  "zh": {
-  "title": "知足不辱，知止不殆",
-  "text": "名与身孰亲？身与货孰多？得与亡孰病？是故甚爱必大费，多藏必厚亡。知足不辱，知止不殆，可以长久。",
-  "source": "《道德经》第四十四章",
-  "translation": "名声和身体，哪个更亲近？身体和财物，哪个更重要？得到和失去，哪个更有害？所以过分贪爱必定付出巨大代价，收藏得太多必定损失得更惨重。懂得满足就不会受辱，懂得适可而止就不会遇到危险，这样才能长久安稳。",
-  "note": "记忆要点：①开头三个“孰”字问句并列，依次是“亲、多、病”，把名、货、得三样身外之物都和“身”对比。②“甚爱—大费”“多藏—厚亡”两两对仗，记住“爱/藏、费/亡”。③结尾“知足不辱，知止不殆”是成语来源，“殆”＝危险。可与第三十三章“知足者富”对照背诵。"
+  "title": "天下难事，必作于易",
+  "text": "图难于其易，为大于其细；天下难事，必作于易；天下大事，必作于细。是以圣人终不为大，故能成其大。",
+  "source": "《道德经》第六十三章",
+  "translation": "想解决难题，要从它还容易的时候着手；想成就大事，要从细微处做起。天下的难事，一定从容易的地方开始；天下的大事，一定从细小的地方做起。所以圣人始终不去贪图做大事，反而能成就大事。",
+  "note": "记忆要点：两组对仗——“图难／为大”对“于其易／于其细”，后句“难事—作于易”“大事—作于细”一一对应，记住“难→易、大→细”这条线就能背全。结尾“终不为大，故能成其大”是老子常用的反向论证，与“千里之行，始于足下”（第六十四章）紧挨着，可串联记忆。正好呼应每天打卡的小习惯。"
  },
  "en": {
-  "topic": "Holiday movies and cozy nights in",
-  "intro": "When it gets dark early and cold outside, a lot of people's favorite plan is staying in with a movie — a perfect, easy chitchat topic in December.",
+  "topic": "Dark mornings and short winter days",
+  "intro": "With the winter solstice about a week away, the days are at their shortest — a natural thing to chat about.",
   "openers": [
-   "Do you have a movie you watch every year around the holidays?",
-   "Are you more of a cozy-night-in person or a go-out-with-friends person in winter?",
-   "Have you binged anything good lately that you'd recommend?"
+   "How are you coping with it getting dark so early these days?",
+   "Do you find it harder to get out of bed on these dark mornings?",
+   "Do you do anything special to get more daylight in winter?"
   ],
   "phrases": [
-   "a feel-good movie — 让人心情变好的温暖电影",
-   "to binge-watch something — 一口气连着看完（剧）",
-   "it never gets old — 怎么看都不腻",
-   "to curl up on the couch — 蜷在沙发上",
-   "no spoilers, please! — 别剧透！"
+   "It's pitch-dark by five. — 五点天就全黑了。",
+   "I'm not a morning person in winter. — 冬天我早上起不来。",
+   "to soak up some sunlight — 晒晒太阳",
+   "The days will start getting longer soon. — 白天很快就会变长了。",
+   "to feel a bit sluggish — 觉得有点没精神、提不起劲"
   ],
   "dialogue": [
-   "A: Any plans for the weekend? It's supposed to be freezing.",
-   "B: Honestly, I just want to curl up on the couch with a feel-good movie.",
-   "A: Same here. Do you have a go-to holiday movie?",
-   "B: I rewatch the same one every December — it never gets old.",
-   "A: I've been binge-watching a new series, but no spoilers, please, I'm only halfway through!",
-   "B: Deal. Let's swap recommendations on Monday."
+   "A: Is it just me, or is it pitch-dark by five now?",
+   "B: Not just you. I'm definitely not a morning person in winter.",
+   "A: Same. I've started taking a short walk at lunch to soak up some sunlight.",
+   "B: That's smart. I always feel a bit sluggish by mid-afternoon.",
+   "A: Hang in there — the solstice is next week, and then the days start getting longer.",
+   "B: Good point. Only a few more weeks of this darkness!"
   ]
  },
  "neijing": {
-  "index": 9,
+  "index": 10,
   "total": 162,
-  "chapter": "素问 · 六节藏象论篇第九",
-  "text": "心者，生之本，神之变也，其华在面，其充在血脉，为阳中之太阳，通于夏气。肺者，气之本，魄之处也，其华在毛，其充在皮，为阳中之太阴，通于秋气。",
-  "translation": "心是生命的根本，是精神活动变化的主宰；它的光华表现在面部，它充养的是血脉；在阴阳属性上是阳中之太阳，与夏天之气相通。肺是一身之气的根本，是魄所藏居的地方；它的光华表现在毫毛，它充养的是皮肤；在阴阳属性上是阳中之太阴，与秋天之气相通。",
+  "chapter": "素问 · 五藏生成篇第十",
+  "text": "诸脉者皆属于目，诸髓者皆属于脑，诸筋者皆属于节，诸血者皆属于心，诸气者皆属于肺，此四支八溪之朝夕也。故人卧血归于肝，肝受血而能视，足受血而能步，掌受血而能握，指受血而能摄。",
+  "translation": "全身的经脉都与眼睛相连，骨髓都汇聚于脑，筋都连属于关节，血都统属于心，气都统属于肺，这些气血从早到晚在四肢和各大关节间流注不息。所以人躺下休息时，血归藏于肝；肝得到血的濡养，眼睛才能看清，脚得到血才能行走，手掌得到血才能握物，手指得到血才能拿取。",
   "points": [
-   "“藏象”指藏于体内的脏腑及其表现于外的征象，本篇是藏象学说的重要源头。",
-   "每一脏都按“本—华—充—阴阳—通于某季”的格式描述：心华在面、充在血脉；肺华在毛、充在皮。",
-   "心通夏气、肺通秋气，体现“四时五脏”相应的整体观。",
-   "古人认为面色、皮毛的状态可以作为观察内在气血的窗口。"
+   "本篇论述五脏与体表（脉、皮、肉、筋、骨）及五色、五味的对应关系，“五藏生成”即五脏所主与所合。",
+   "“诸血者皆属于心，诸气者皆属于肺”概括了心主血、肺主气的基本观点。",
+   "“人卧血归于肝”是“肝藏血”理论的重要出处，强调休息时气血回归、调养的意义。",
+   "“肝受血而能视”把用眼与气血联系起来，是后世重视养目、养血的经典依据。"
   ],
-  "practice": "今天早晚洗脸时留意一下自己的面色和皮肤状态；冬季空气干燥，出门护好皮肤、做几次缓慢的深呼吸，让身体在寒冷中也保持舒展。"
+  "practice": "今晚睡前半小时放下手机和屏幕，闭目静躺几分钟，再按时入睡，让眼睛和身体都好好休息。"
  }
 }

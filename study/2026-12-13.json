@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-13",
+ "ja": {
+  "kind": "名言",
+  "title": "人生（じんせい）は一箱（ひとはこ）のマッチ",
+  "text": "人生（じんせい）は一箱（ひとはこ）のマッチに似て（にて）いる。重大（じゅうだい）に扱う（あつかう）のは莫迦莫迦しい（ばかばかしい）。重大（じゅうだい）に扱わ（あつかわ）なければ危険（きけん）である。",
+  "source": "芥川龍之介（あくたがわりゅうのすけ）『侏儒の言葉（しゅじゅのことば）』（1923–1927）",
+  "translation": "人生就像一盒火柴。郑重其事地对待它未免可笑；可若不郑重对待，又很危险。",
+  "note": "『侏儒の言葉（しゅじゅのことば）』是芥川晚年在杂志『文藝春秋（ぶんげいしゅんじゅう）』上连载的箴言集，以短小、反讽的警句见长。这一则用“火柴”作比：火柴平凡廉价，却能引火成灾，恰好道出人生既不必过分沉重、又不可掉以轻心的两面性。前后两句用「重大（じゅうだい）に扱う（あつかう）」的肯定与否定形式对举，形成悖论式的修辞。原文为旧假名「マツチ」「似て（にて）ゐる」「扱ふ（あつかう）」「危險（きけん）」，此处按现代写法。易错读音：「一箱（ひとはこ）」不读「いっぱこ」；「莫迦莫迦しい（ばかばかしい）」是「馬鹿馬鹿しい（ばかばかしい）」的另一种汉字写法。",
+  "grammar": {
+   "pattern": "〜といえども",
+   "meaning": "“即使是……也”“虽说……但”。先承认某个前提，再说出与之相反或不受其影响的结论，书面语色彩浓。接续：名词／动词・形容词普通形＋といえども，后项常接「〜ない」「〜なければならない」等。",
+   "examples": [
+    "子供（こども）といえども、ルールは守ら（まもら）なければならない。（即使是孩子，也必须遵守规则。）",
+    "冬（ふゆ）といえども、この地方（ちほう）では雪（ゆき）がほとんど降ら（ふら）ない。（虽说是冬天，这个地方几乎不下雪。）",
+    "専門家（せんもんか）といえども、すべてを知って（しって）いるわけではない。（即便是专家，也并非无所不知。）"
+   ]
+  }
+ },
+ "zh": {
+  "title": "天下难事，必作于易",
+  "text": "图难于其易，为大于其细；天下难事，必作于易；天下大事，必作于细。是以圣人终不为大，故能成其大。",
+  "source": "《道德经》第六十三章",
+  "translation": "想解决难题，要从它还容易的时候着手；想成就大事，要从细微处做起。天下的难事，一定从容易的地方开始；天下的大事，一定从细小的地方做起。所以圣人始终不去贪图做大事，反而能成就大事。",
+  "note": "记忆要点：两组对仗——“图难／为大”对“于其易／于其细”，后句“难事—作于易”“大事—作于细”一一对应，记住“难→易、大→细”这条线就能背全。结尾“终不为大，故能成其大”是老子常用的反向论证，与“千里之行，始于足下”（第六十四章）紧挨着，可串联记忆。正好呼应每天打卡的小习惯。"
+ },
+ "en": {
+  "topic": "Dark mornings and short winter days",
+  "intro": "With the winter solstice about a week away, the days are at their shortest — a natural thing to chat about.",
+  "openers": [
+   "How are you coping with it getting dark so early these days?",
+   "Do you find it harder to get out of bed on these dark mornings?",
+   "Do you do anything special to get more daylight in winter?"
+  ],
+  "phrases": [
+   "It's pitch-dark by five. — 五点天就全黑了。",
+   "I'm not a morning person in winter. — 冬天我早上起不来。",
+   "to soak up some sunlight — 晒晒太阳",
+   "The days will start getting longer soon. — 白天很快就会变长了。",
+   "to feel a bit sluggish — 觉得有点没精神、提不起劲"
+  ],
+  "dialogue": [
+   "A: Is it just me, or is it pitch-dark by five now?",
+   "B: Not just you. I'm definitely not a morning person in winter.",
+   "A: Same. I've started taking a short walk at lunch to soak up some sunlight.",
+   "B: That's smart. I always feel a bit sluggish by mid-afternoon.",
+   "A: Hang in there — the solstice is next week, and then the days start getting longer.",
+   "B: Good point. Only a few more weeks of this darkness!"
+  ]
+ },
+ "neijing": {
+  "index": 10,
+  "total": 162,
+  "chapter": "素问 · 五藏生成篇第十",
+  "text": "诸脉者皆属于目，诸髓者皆属于脑，诸筋者皆属于节，诸血者皆属于心，诸气者皆属于肺，此四支八溪之朝夕也。故人卧血归于肝，肝受血而能视，足受血而能步，掌受血而能握，指受血而能摄。",
+  "translation": "全身的经脉都与眼睛相连，骨髓都汇聚于脑，筋都连属于关节，血都统属于心，气都统属于肺，这些气血从早到晚在四肢和各大关节间流注不息。所以人躺下休息时，血归藏于肝；肝得到血的濡养，眼睛才能看清，脚得到血才能行走，手掌得到血才能握物，手指得到血才能拿取。",
+  "points": [
+   "本篇论述五脏与体表（脉、皮、肉、筋、骨）及五色、五味的对应关系，“五藏生成”即五脏所主与所合。",
+   "“诸血者皆属于心，诸气者皆属于肺”概括了心主血、肺主气的基本观点。",
+   "“人卧血归于肝”是“肝藏血”理论的重要出处，强调休息时气血回归、调养的意义。",
+   "“肝受血而能视”把用眼与气血联系起来，是后世重视养目、养血的经典依据。"
+  ],
+  "practice": "今晚睡前半小时放下手机和屏幕，闭目静躺几分钟，再按时入睡，让眼睛和身体都好好休息。"
+ }
+}
