@@ -1,23 +1,23 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "items": [
   {
-   "name": "想吃零食先问饿不饿",
-   "cat": "心理",
-   "desc": "今天每次想伸手拿零食时，先停一下问自己“是真饿还是无聊”；如果只是无聊，就起身走两步、换个房间，或做件手上的小事（读几页书、拼图），做到就打卡。",
-   "why": "人物：12月16日，克利夫兰诊所心理学家 Susan Albers 博士在健康专栏中提醒，很多人吃东西其实是因为无聊；她建议进食前先确认自己饿不饿，无聊时换个环境、让手和脑子忙起来，少刷手机，还可以提前写好一份“无聊菜单”——列出五件能让自己提起精神的事。",
-   "source": "News4JAX（Cleveland Clinic News Service）",
-   "url": "https://news4jax.com/health/2026/12/16/are-you-actually-hungry-or-just-bored",
+   "name": "躺床睡不着就起身",
+   "cat": "睡眠作息",
+   "desc": "上床后大约15分钟还睡不着，就起来到昏暗处看看书或听有声书，等有困意再回床上。",
+   "why": "人物：行为睡眠医学心理学家 Sara Nowakowski 在《华盛顿邮报》的专家习惯专题中说，自己睡不着时不会硬躺，而是起床做点放松的事；亚利桑那大学的 Michael Grandner 也提醒，在床上躺太久会让大脑把床和焦虑联系起来。",
+   "source": "华盛顿邮报（经 Yahoo Life 转载）",
+   "url": "https://www.yahoo.com/lifestyle/wellness/nutrition/healthy-eating/articles/9-habits-health-experts-personally-110000261.html",
    "tag": "人物访谈"
   },
   {
-   "name": "早餐八点前吃",
-   "cat": "饮食",
-   "desc": "今天起床后别拖着不吃，争取在早上7–8点之间吃完第一顿饭（哪怕简单的鸡蛋加面包），做到就打卡。",
-   "why": "热点：12月15日报道的一项研究（华中科技大学团队发表于《欧洲临床营养学杂志》）分析了3万多名40岁以上美国成年人的数据，发现与7–8点吃第一顿饭的人相比，第一顿拖到中午以后的人全因死亡风险高约29%；不过这属于观察性关联，研究者也说明无法证明提前吃早餐就能延寿。",
-   "source": "AOL（转载自 Daily Voice）",
-   "url": "https://www.aol.com/articles/breakfast-habit-linked-longer-life-110000000.html",
-   "tag": "热点话题"
+   "name": "起床前转转脚踝",
+   "cat": "运动",
+   "desc": "醒来先别急着下床，躺着左右摆腿、转几圈脚踝，起身后再做两三个舒展背、颈、髋的动作。",
+   "why": "人物：物理治疗师 Jennifer Vincenzo 在同一专题中分享，她每天下床前先活动腿和脚踝，起床后做几个瑜伽动作；早晨和寒冷天气里关节容易僵硬，先动一动能让关节更灵活。",
+   "source": "华盛顿邮报（经 Yahoo Life 转载）",
+   "url": "https://www.yahoo.com/lifestyle/wellness/nutrition/healthy-eating/articles/9-habits-health-experts-personally-110000261.html",
+   "tag": "人物访谈"
   }
  ]
 }
