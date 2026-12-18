@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-19",
+ "ja": {
+  "kind": "名段",
+  "title": "高瀬舟（たかせぶね）",
+  "text": "高瀬舟（たかせぶね）は京都（きょうと）の高瀬川（たかせがわ）を上下（じょうげ）する小舟（こぶね）である。徳川時代（とくがわじだい）に京都（きょうと）の罪人（ざいにん）が遠島（えんとう）を申し渡される（もうしわたされる）と、本人（ほんにん）の親類（しんるい）が牢屋敷（ろうやしき）へ呼び出されて（よびだされて）、そこで暇乞い（いとまごい）をすることを許された（ゆるされた）。",
+  "source": "森鷗外（もりおうがい）『高瀬舟（たかせぶね）』（1916）冒頭（ぼうとう）",
+  "translation": "高濑舟是在京都高濑川上往来航行的小船。德川时代，京都的犯人一旦被判流放远岛，其亲属便会被叫到牢狱，在那里获准与犯人告别。",
+  "note": "『高瀬舟（たかせぶね）』1916年发表于『中央公論（ちゅうおうこうろん）』，取材自江户随笔『翁草（おきなぐさ）』，围绕“知足”与“安乐死”两个主题展开，是鷗外（おうがい）晚年历史小说的代表作。开头用「〜である」的冷静断定句先解释“高濑舟”是什么，再交代流放制度，像史书一样客观铺陈，为后面押送官庄兵卫（しょうべえ）与犯人喜助（きすけ）的对话营造了沉静的氛围。易错读音：「上下（じょうげ）」此处指船上行下行，不读「うえした」；「遠島（えんとう）」是江户时代的流放刑，不读「とおじま」；「暇乞い（いとまごい）」意为告别，不读「ひまごい」；「親類（しんるい）」不要读成「おやるい」。",
+  "grammar": {
+   "pattern": "〜をもって",
+   "meaning": "表示手段、方法、依据（“以……、用……”），也可表示时间界限（“以……为限、到……为止”），多用于正式（せいしき）场合和书面语（しょめんご）。接续：名词（めいし）＋をもって。",
+   "examples": [
+    "本日（ほんじつ）をもって、当店（とうてん）は閉店（へいてん）いたします。（本店将于今天停止营业。）",
+    "合否（ごうひ）の結果（けっか）は書面（しょめん）をもってお知らせ（おしらせ）します。（录取与否的结果将以书面形式通知。）",
+    "彼（かれ）は持ち前（もちまえ）の粘り強さ（ねばりづよさ）をもって、難局（なんきょく）を乗り切った（のりきった）。（他凭着天生的韧劲渡过了难关。）"
+   ]
+  }
+ },
+ "zh": {
+  "title": "柔弱者生之徒",
+  "text": "人之生也柔弱，其死也坚强。草木之生也柔脆，其死也枯槁。故坚强者死之徒，柔弱者生之徒。是以兵强则不胜，木强则折。强大处下，柔弱处上。",
+  "source": "《道德经》第七十六章",
+  "translation": "人活着的时候身体柔软，死了就变得僵硬。草木生长时柔嫩脆弱，死了就干枯僵硬。所以坚硬强横的属于死亡一类，柔软谦弱的属于生存一类。因此用兵逞强就不能取胜，树木太硬就容易折断。强大的反而处于下位，柔弱的反而居于上位。",
+  "note": "记忆要点：①全章按“人—草木—兵与木—结论”四层推进，先举生命现象，再推到处世。②两组对仗：“柔弱/坚强”“柔脆/枯槁”，“死之徒/生之徒”。③“木强则折”在王弼本作“木强则兵”，通行本多作“折”，背诵用“折”即可。④与第八章“上善若水”、第七十八章“天下莫柔弱于水”可以串起来记。"
+ },
+ "en": {
+  "topic": "The winter solstice and the longest night",
+  "intro": "With the winter solstice coming up on December 22, the darkest day of the year is a natural thing to chat about.",
+  "openers": [
+   "Did you know the solstice is this Tuesday? After that, the days start getting longer again.",
+   "Do you have any winter solstice traditions, like eating something special or taking a hot bath?",
+   "How do you cope with it getting dark so early this time of year?"
+  ],
+  "phrases": [
+   "the shortest day of the year — 一年中白天最短的一天",
+   "the days are drawing in — 白天越来越短",
+   "it's pitch-dark by five — 五点天就全黑了",
+   "something to look forward to — 值得期待的事",
+   "turn the corner — 熬过最难的阶段、开始好转"
+  ],
+  "dialogue": [
+   "A: It was pitch-dark by five again yesterday. I can't wait for the solstice to be over.",
+   "B: Same here. The good news is, after Tuesday the days start getting longer.",
+   "A: True. Do you do anything special for it?",
+   "B: My family takes a yuzu bath and eats pumpkin. It's supposed to keep you healthy through winter.",
+   "A: That sounds lovely. Maybe I'll try the yuzu bath this year.",
+   "B: You should! It makes the long night feel like something to look forward to."
+  ]
+ },
+ "neijing": {
+  "index": 16,
+  "total": 162,
+  "chapter": "素问 · 诊要经终论篇第十六",
+  "text": "正月二月，天气始方，地气始发，人气在肝。三月四月，天气正方，地气定发，人气在脾。五月六月，天气盛，地气高，人气在头。七月八月，阴气始杀，人气在肺。九月十月，阴气始冰，地气始闭，人气在心。十一月十二月，冰复，地气合，人气在肾。",
+  "translation": "正月、二月，天气开始发动，地气开始萌发，人的气血主要在肝。三月、四月，天气正当生发，地气确定上升，人气在脾。五月、六月，天气旺盛，地气上升到高处，人气在头部。七月、八月，阴气开始肃杀，人气在肺。九月、十月，阴气开始凝结成冰，地气开始闭藏，人气在心。十一月、十二月，冰冻又加厚，地气闭合，人气在肾。",
+  "points": [
+   "本篇讲诊断与针刺要随四时月份变化，开篇以每两个月为一段，说明人体之气随天地之气而转移的部位。",
+   "十一月、十二月（大致对应冬至前后的农历月份）“冰复，地气合”，天地闭藏，人气内藏于肾，与《四气调神大论》“冬藏”思想一致。",
+   "篇名“诊要”指诊治要领，“经终”指十二经脉之气衰竭终绝时的表现，篇末详述了各经气绝的征象。"
+  ],
+  "practice": "冬至将近，天地进入闭藏阶段：今晚试着比平时早睡半小时，睡前用温水泡脚十分钟，让身体顺应“藏”的节奏。"
+ }
+}
