@@ -1,23 +1,23 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "items": [
   {
-   "name": "每晚五分钟复盘",
-   "cat": "效率",
-   "desc": "睡前花五分钟回顾今天：做成了什么、哪里可以更好，并问自己今天有没有为健康做一件好事。",
-   "why": "人物：作家 Ryan Holiday 在谈 2027 年如何养成好习惯时建议，每天抽五分钟把这一天“拿出来审视”，再配合每天读一页书、散步等小步骤积累。",
-   "source": "RyanHoliday.net",
-   "url": "https://ryanholiday.net/the-secret-to-better-habits-in-2027/",
-   "tag": "人物访谈"
+   "name": "每天吃够两份水果",
+   "cat": "饮食",
+   "desc": "每天吃约两拳头量的水果，比如一个大苹果加一根香蕉，或一个橙子、一个猕猴桃再加一小碗草莓，分到早餐和下午加餐里。",
+   "why": "热点：《柳叶刀·公共卫生》分析204个国家的饮食数据发现，全球不到1%的成年人水果吃够量，水果吃得少已成为损失健康寿命的头号饮食因素，甚至超过高盐。",
+   "source": "ScienceAlert",
+   "url": "https://www.sciencealert.com/theres-one-thing-almost-all-of-us-should-be-eating-more-of-massive-global-health-study-reveals",
+   "tag": "热点话题"
   },
   {
-   "name": "甜食配无糖热茶",
+   "name": "先吃菜肉后吃主食",
    "cat": "饮食",
-   "desc": "冬至前后吃汤圆等甜点时，搭配一杯无糖热茶，并相应减少这一餐的主食量。",
-   "why": "热点：12 月 22 日冬至将至，台湾媒体提醒汤圆糯米黏、馅料糖油高，专家建议配无糖热茶助消化、少吃当餐主食以免发胖。",
-   "source": "TVBS新闻网",
-   "url": "https://news.tvbs.com.tw/life/4064892",
-   "tag": "热点话题"
+   "desc": "每餐先吃蔬菜和肉蛋等蛋白质，再吃米饭、面包和甜点，不用少吃，只是调整顺序。",
+   "why": "人物：滑雪奥运冠军林赛·沃恩在访谈中说，她吃饭会先吃脂肪、蔬菜和蛋白质，再吃糖和碳水，并靠稳定的日常作息保持状态。",
+   "source": "Fortune（DAILY NEWS 转载）",
+   "url": "https://dailynews.us/olympian-lindsey-vonn-says-she-still-has-no-work-life-balance-dn",
+   "tag": "人物访谈"
   }
  ]
 }
