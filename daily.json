@@ -1,23 +1,23 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "items": [
   {
-   "name": "每天吃够两份水果",
-   "cat": "饮食",
-   "desc": "每天吃约两拳头量的水果，比如一个大苹果加一根香蕉，或一个橙子、一个猕猴桃再加一小碗草莓，分到早餐和下午加餐里。",
-   "why": "热点：《柳叶刀·公共卫生》分析204个国家的饮食数据发现，全球不到1%的成年人水果吃够量，水果吃得少已成为损失健康寿命的头号饮食因素，甚至超过高盐。",
-   "source": "ScienceAlert",
-   "url": "https://www.sciencealert.com/theres-one-thing-almost-all-of-us-should-be-eating-more-of-massive-global-health-study-reveals",
-   "tag": "热点话题"
+   "name": "睡前收拾好明早",
+   "cat": "生活",
+   "desc": "睡前花5分钟把书桌、厨房台面收拾干净，把明早要用的东西放到位，第二天醒来直接开始。",
+   "why": "人物：旅居加州的人生教练、作家松田いつみ在「朝時間.jp」的晨间访谈中说，她会在前一晚把桌面、房间和厨房整理好，当作“前一天的自己送给第二天早上的自己的礼物”，让上午能专心工作和创作。",
+   "source": "朝時間.jp",
+   "url": "https://asajikan.jp/article/331285",
+   "tag": "人物访谈"
   },
   {
-   "name": "先吃菜肉后吃主食",
-   "cat": "饮食",
-   "desc": "每餐先吃蔬菜和肉蛋等蛋白质，再吃米饭、面包和甜点，不用少吃，只是调整顺序。",
-   "why": "人物：滑雪奥运冠军林赛·沃恩在访谈中说，她吃饭会先吃脂肪、蔬菜和蛋白质，再吃糖和碳水，并靠稳定的日常作息保持状态。",
-   "source": "Fortune（DAILY NEWS 转载）",
-   "url": "https://dailynews.us/olympian-lindsey-vonn-says-she-still-has-no-work-life-balance-dn",
-   "tag": "人物访谈"
+   "name": "睡前温暖双脚",
+   "cat": "睡眠作息",
+   "desc": "上床前用温水泡脚几分钟或换上宽松的棉袜，让双脚暖和后再入睡。",
+   "why": "热点：明天（12月22日）冬至，一年中夜最长；新浪健康12月20日的热点汇总提到，有研究认为脚冷会妨碍身体散热入睡，睡觉时穿袜子或许能改善睡眠质量。",
+   "source": "新浪健康",
+   "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908xku7.html",
+   "tag": "热点话题"
   }
  ]
 }
