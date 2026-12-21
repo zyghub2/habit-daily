@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-22",
+ "ja": {
+  "kind": "名段",
+  "title": "トロッコの工事（こうじ）",
+  "text": "小田原（おだわら）熱海（あたみ）間（かん）に、軽便鉄道（けいべんてつどう）敷設（ふせつ）の工事（こうじ）が始まった（はじまった）のは、良平（りょうへい）の八つ（やっつ）の年（とし）だった。良平（りょうへい）は毎日（まいにち）村外れ（むらはずれ）へ、その工事（こうじ）を見物（けんぶつ）に行った（いった）。",
+  "source": "芥川龍之介（あくたがわりゅうのすけ）『トロッコ』（1922）冒頭（ぼうとう）",
+  "translation": "小田原到热海之间开始铺设轻便铁路的工程，是良平八岁那年。良平每天都跑到村子边上，去看那工程。",
+  "note": "『トロッコ（とろっこ）』是芥川龍之介（あくたがわりゅうのすけ）1922年发表的短篇，写八岁的良平（りょうへい）跟着工人推矿车越走越远，天黑前独自一路狂奔回家的经历，结尾笔锋一转写到长大后为生活奔忙的他，常会想起那条“薄暗い（うすぐらい）”的山路。开头两句用平实的叙述交代时间、地点和人物，节奏简洁，适合整段背诵。读音要点：「熱海（あたみ）」是熟字训，不能按字读；「間（かん）」在地名之间读かん，表示“…之间”；「敷設（ふせつ）」意为铺设，不读「しきせつ」；「八つ（やっつ）」带促音；「村外れ（むらはずれ）」意为村边。年末回首，也不妨想想自己童年时“每天都想去看”的东西是什么。",
+  "grammar": {
+   "pattern": "〜を限りに",
+   "meaning": "“以…为限／从…起就不再…”，表示以某个时间点为界结束一直持续的事情，常用于宣布停止、引退、告别。接续：名词（今日（きょう）、今年（ことし）、今回（こんかい）等表示时间或机会的词）＋を限りに。也可表示“竭尽…”，如「声（こえ）を限りに叫ぶ（さけぶ）」（拼尽全力大喊）。",
+   "examples": [
+    "今年（ことし）を限り（かぎり）に、夜更かし（よふかし）の習慣（しゅうかん）をやめることにした。（我决定从今年起，再也不熬夜了。）",
+    "あの店（みせ）は今月（こんげつ）を限り（かぎり）に閉店（へいてん）するそうだ。（听说那家店到本月底就要关门了。）",
+    "彼女（かのじょ）は今日（きょう）の公演（こうえん）を限り（かぎり）に舞台（ぶたい）から引退（いんたい）する。（她将以今天的演出为限，从舞台上引退。）"
+   ]
+  }
+ },
+ "zh": {
+  "title": "我有三宝",
+  "text": "我有三宝，持而保之：一曰慈，二曰俭，三曰不敢为天下先。慈故能勇；俭故能广；不敢为天下先，故能成器长。",
+  "source": "《道德经》第六十七章",
+  "translation": "我有三件宝贝，一直持守珍藏：第一是慈爱，第二是俭约，第三是不敢抢在天下人前面。因为慈爱，所以能勇敢；因为俭约，所以能宽裕长远；因为不争先，所以能成为众人的首领。",
+  "note": "记忆抓手：先记“三宝”——慈、俭、不敢为天下先，再记对应的三个结果——勇、广、成器长，前后一一对应。“俭”不只是省钱，更是收敛精力、不浪费，所以才能“广”；“器长”指万物（众人）之长。年底盘点开销和精力时，这一章很适合拿来提醒自己：少一点挥霍，多一点余裕。"
+ },
+ "en": {
+  "topic": "Holiday cards and season's greetings",
+  "intro": "Around Christmas and the New Year, asking how people stay in touch over the holidays is a warm, easy way to get a conversation going.",
+  "openers": [
+   "Do you still send holiday cards, or is it all messages now?",
+   "Who's the first person you message when the new year starts?",
+   "Have you ever gotten a card from someone you hadn't heard from in years?"
+  ],
+  "phrases": [
+   "send season's greetings — 送上节日问候",
+   "a handwritten note — 一张手写的便条",
+   "stay in touch — 保持联系",
+   "reconnect with someone — 和某人重新联系上",
+   "it's the thought that counts — 心意最重要"
+  ],
+  "dialogue": [
+   "A: Are you sending holiday cards this year?",
+   "B: Just a few — mostly to my grandparents. They love a handwritten note.",
+   "A: That's sweet. I usually just send season's greetings by text.",
+   "B: Nothing wrong with that. It's the thought that counts.",
+   "A: True. Actually, I might use it as a chance to reconnect with some old friends.",
+   "B: Good idea — the holidays are the perfect excuse to stay in touch."
+  ]
+ },
+ "neijing": {
+  "index": 19,
+  "total": 162,
+  "chapter": "素问 · 玉机真脏论篇第十九",
+  "text": "帝曰：冬脉如营，何如而营？岐伯曰：冬脉者肾也，北方水也，万物之所以合藏也，故其气来沉以搏，故曰营，反此者病。",
+  "translation": "黄帝问：冬天的脉象像营垒一样，怎样才算“营”呢？岐伯回答：冬天的脉象对应肾，属北方、属水，这是万物闭合收藏的时节，所以脉气来时沉而有力，就叫作“营”；与此相反的就是病脉。",
+  "points": [
+   "本篇以“玉机”为名，意为把四时脉象的道理刻在玉版上珍藏，强调其重要。",
+   "篇中依次讲春脉如弦（肝）、夏脉如钩（心）、秋脉如浮（肺）、冬脉如营（肾），脉象随四季而变。",
+   "“营”有营垒、守藏之意，冬季万物收藏，人体气血也偏于内守，所以脉偏沉。",
+   "本篇还论述五脏病传的规律，以及“真脏脉”出现是胃气衰败的危重之象。"
+  ],
+  "practice": "今天冬至，顺应“合藏”之意：晚上少熬夜、早点上床，出门注意腰背和双脚保暖，给身体留一点闭藏休养的时间。"
+ }
+}
