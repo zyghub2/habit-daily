@@ -1,65 +1,65 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "ja": {
   "kind": "名段",
-  "title": "トロッコの工事（こうじ）",
-  "text": "小田原（おだわら）熱海（あたみ）間（かん）に、軽便鉄道（けいべんてつどう）敷設（ふせつ）の工事（こうじ）が始まった（はじまった）のは、良平（りょうへい）の八つ（やっつ）の年（とし）だった。良平（りょうへい）は毎日（まいにち）村外れ（むらはずれ）へ、その工事（こうじ）を見物（けんぶつ）に行った（いった）。",
-  "source": "芥川龍之介（あくたがわりゅうのすけ）『トロッコ』（1922）冒頭（ぼうとう）",
-  "translation": "小田原到热海之间开始铺设轻便铁路的工程，是良平八岁那年。良平每天都跑到村子边上，去看那工程。",
-  "note": "『トロッコ（とろっこ）』是芥川龍之介（あくたがわりゅうのすけ）1922年发表的短篇，写八岁的良平（りょうへい）跟着工人推矿车越走越远，天黑前独自一路狂奔回家的经历，结尾笔锋一转写到长大后为生活奔忙的他，常会想起那条“薄暗い（うすぐらい）”的山路。开头两句用平实的叙述交代时间、地点和人物，节奏简洁，适合整段背诵。读音要点：「熱海（あたみ）」是熟字训，不能按字读；「間（かん）」在地名之间读かん，表示“…之间”；「敷設（ふせつ）」意为铺设，不读「しきせつ」；「八つ（やっつ）」带促音；「村外れ（むらはずれ）」意为村边。年末回首，也不妨想想自己童年时“每天都想去看”的东西是什么。",
+  "title": "花（はな）はさかりに",
+  "text": "花（はな）はさかりに、月（つき）はくまなきをのみ見る（みる）ものかは。雨（あめ）に対ひ（むかい）て月（つき）を恋ひ（こい）、垂れこめ（たれこめ）て春（はる）の行衛（ゆくえ）知らぬ（しらぬ）も、なほあはれに情深し（なさけふかし）。",
+  "source": "兼好法師（けんこうほうし）『徒然草（つれづれぐさ）』第百三十七段（だいひゃくさんじゅうしちだん）（1330年頃（ねんごろ））",
+  "translation": "樱花难道只该看盛开之时，月亮只该看毫无遮蔽的满月吗？对着雨天思念看不见的月亮，闭门不出、不知春天已悄然逝去，这样反而更有情致、更加动人。",
+  "note": "这是『徒然草（つれづれぐさ）』最有名的段落之一，体现日本中世“不完全之美”的审美：未开的花、将落的花、被云遮住的月，比圆满之物更能引人遐思。「〜ものかは」是反语，意为“难道…吗（不是的）”。读音要点：「対ひ（むかい）」古文写作「むかひ」，现代读むかい；「恋ひ（こい）」同理；「行衛（ゆくえ）」是「行方（ゆくえ）」的旧写法；「なほ」读なお；「あはれ」读あわれ。年末岁尾，正好用这段话提醒自己：没做完、不圆满的一年，也自有它的味道。",
   "grammar": {
-   "pattern": "〜を限りに",
-   "meaning": "“以…为限／从…起就不再…”，表示以某个时间点为界结束一直持续的事情，常用于宣布停止、引退、告别。接续：名词（今日（きょう）、今年（ことし）、今回（こんかい）等表示时间或机会的词）＋を限りに。也可表示“竭尽…”，如「声（こえ）を限りに叫ぶ（さけぶ）」（拼尽全力大喊）。",
+   "pattern": "〜もさることながら",
+   "meaning": "“…自不必说，（更重要的是）…”，先承认前项当然重要，再强调后项更值得一提，多用于正式场合。接续：名词＋もさることながら。注意后项常带「も」「が大切（たいせつ）だ」等表示更进一步的说法。",
    "examples": [
-    "今年（ことし）を限り（かぎり）に、夜更かし（よふかし）の習慣（しゅうかん）をやめることにした。（我决定从今年起，再也不熬夜了。）",
-    "あの店（みせ）は今月（こんげつ）を限り（かぎり）に閉店（へいてん）するそうだ。（听说那家店到本月底就要关门了。）",
-    "彼女（かのじょ）は今日（きょう）の公演（こうえん）を限り（かぎり）に舞台（ぶたい）から引退（いんたい）する。（她将以今天的演出为限，从舞台上引退。）"
+    "この店（みせ）は味（あじ）もさることながら、店員（てんいん）の接客（せっきゃく）が素晴らしい（すばらしい）。（这家店味道自不必说，店员的服务更是出色。）",
+    "試験（しけん）の結果（けっか）もさることながら、毎日（まいにち）続けた（つづけた）努力（どりょく）に意味（いみ）がある。（考试结果固然重要，每天坚持的努力更有意义。）",
+    "年末（ねんまつ）は仕事（しごと）の忙しさ（いそがしさ）もさることながら、寒さ（さむさ）で体調（たいちょう）を崩し（くずし）やすい。（年底工作忙自不用说，还容易因为天冷而身体不适。）"
    ]
   }
  },
  "zh": {
-  "title": "我有三宝",
-  "text": "我有三宝，持而保之：一曰慈，二曰俭，三曰不敢为天下先。慈故能勇；俭故能广；不敢为天下先，故能成器长。",
-  "source": "《道德经》第六十七章",
-  "translation": "我有三件宝贝，一直持守珍藏：第一是慈爱，第二是俭约，第三是不敢抢在天下人前面。因为慈爱，所以能勇敢；因为俭约，所以能宽裕长远；因为不争先，所以能成为众人的首领。",
-  "note": "记忆抓手：先记“三宝”——慈、俭、不敢为天下先，再记对应的三个结果——勇、广、成器长，前后一一对应。“俭”不只是省钱，更是收敛精力、不浪费，所以才能“广”；“器长”指万物（众人）之长。年底盘点开销和精力时，这一章很适合拿来提醒自己：少一点挥霍，多一点余裕。"
+  "title": "问刘十九",
+  "text": "绿蚁新醅酒，红泥小火炉。晚来天欲雪，能饮一杯无？",
+  "source": "《全唐诗》白居易《问刘十九》",
+  "translation": "新酿的米酒还没过滤，浮着绿色的酒渣，红泥砌成的小火炉烧得正旺。傍晚天色阴沉，眼看就要下雪了，你能来和我喝一杯吗？",
+  "note": "记忆要点：前两句是两个名词短语，一“酒”一“炉”，绿与红颜色对照；第三句写天气“欲雪”，营造寒冷氛围；末句一问，把温暖与邀请都落在朋友身上。“绿蚁”指新酒表面浮起的细小绿色泡沫，“醅”是未过滤的酒，“无”是句末疑问词，相当于“吗”。全诗只有二十字，冬夜读来格外暖心，可以试着把它发给想约的朋友。"
  },
  "en": {
-  "topic": "Holiday cards and season's greetings",
-  "intro": "Around Christmas and the New Year, asking how people stay in touch over the holidays is a warm, easy way to get a conversation going.",
+  "topic": "Holiday music and Christmas songs",
+  "intro": "A few days before Christmas, holiday songs are playing everywhere, so asking about favorite tunes is an easy and cheerful conversation starter.",
   "openers": [
-   "Do you still send holiday cards, or is it all messages now?",
-   "Who's the first person you message when the new year starts?",
-   "Have you ever gotten a card from someone you hadn't heard from in years?"
+   "Do you have a favorite holiday song, or do they all start to sound the same by now?",
+   "When do you think it's okay to start playing Christmas music?",
+   "Is there a song that instantly takes you back to your childhood holidays?"
   ],
   "phrases": [
-   "send season's greetings — 送上节日问候",
-   "a handwritten note — 一张手写的便条",
-   "stay in touch — 保持联系",
-   "reconnect with someone — 和某人重新联系上",
-   "it's the thought that counts — 心意最重要"
+   "get stuck in my head — （歌）在脑子里挥之不去",
+   "on repeat — 单曲循环",
+   "sing along — 跟着一起唱",
+   "a classic — 经典老歌",
+   "put me in the holiday mood — 让我有了过节的感觉"
   ],
   "dialogue": [
-   "A: Are you sending holiday cards this year?",
-   "B: Just a few — mostly to my grandparents. They love a handwritten note.",
-   "A: That's sweet. I usually just send season's greetings by text.",
-   "B: Nothing wrong with that. It's the thought that counts.",
-   "A: True. Actually, I might use it as a chance to reconnect with some old friends.",
-   "B: Good idea — the holidays are the perfect excuse to stay in touch."
+   "A: Every store I walk into is playing the same three Christmas songs.",
+   "B: I know! One of them has been stuck in my head all week.",
+   "A: Which one?",
+   "B: An old classic my mom always played. I've honestly had it on repeat.",
+   "A: Ha, I get it. A good holiday song really puts me in the holiday mood.",
+   "B: Same. Let's make a playlist and sing along on Christmas Eve."
   ]
  },
  "neijing": {
-  "index": 19,
+  "index": 20,
   "total": 162,
-  "chapter": "素问 · 玉机真脏论篇第十九",
-  "text": "帝曰：冬脉如营，何如而营？岐伯曰：冬脉者肾也，北方水也，万物之所以合藏也，故其气来沉以搏，故曰营，反此者病。",
-  "translation": "黄帝问：冬天的脉象像营垒一样，怎样才算“营”呢？岐伯回答：冬天的脉象对应肾，属北方、属水，这是万物闭合收藏的时节，所以脉气来时沉而有力，就叫作“营”；与此相反的就是病脉。",
+  "chapter": "素问 · 三部九候论篇第二十",
+  "text": "天地之至数，始于一，终于九焉。一者天，二者地，三者人，因而三之，三三者九，以应九野。故人有三部，部有三候，以决死生，以处百病，以调虚实，而除邪疾。",
+  "translation": "天地间最根本的数，从一开始，到九终止。一代表天，二代表地，三代表人；把天、地、人再各分为三，三三得九，以对应大地的九个分野。所以人体诊脉分上、中、下三部，每部又有天、地、人三候，用来判断生死、处理各种疾病、调和虚实，从而祛除病邪。",
   "points": [
-   "本篇以“玉机”为名，意为把四时脉象的道理刻在玉版上珍藏，强调其重要。",
-   "篇中依次讲春脉如弦（肝）、夏脉如钩（心）、秋脉如浮（肺）、冬脉如营（肾），脉象随四季而变。",
-   "“营”有营垒、守藏之意，冬季万物收藏，人体气血也偏于内守，所以脉偏沉。",
-   "本篇还论述五脏病传的规律，以及“真脏脉”出现是胃气衰败的危重之象。"
+   "“三部九候”是古代全身遍诊法：头面为上部、手为中部、足为下部，每部各取天、地、人三处诊脉。",
+   "本篇以“天地人”三才和“九野”来类比人体，体现《内经》天人相应的思想。",
+   "诊断的目的落在“调虚实”：实者泻之，虚者补之，与后世寸口诊脉法相互补充。",
+   "篇中强调要比较各部脉象是否协调一致，某一处独大、独小、独疾、独迟都提示有病。"
   ],
-  "practice": "今天冬至，顺应“合藏”之意：晚上少熬夜、早点上床，出门注意腰背和双脚保暖，给身体留一点闭藏休养的时间。"
+  "practice": "今天找一个安静的时候，静坐一分钟，把手指轻放在手腕内侧感受自己的脉搏，留意它的快慢和节律，借此体会“三部九候”中“察其协调”的意思；如有明显不适请咨询医生。"
  }
 }

@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-23",
+ "ja": {
+  "kind": "名段",
+  "title": "花（はな）はさかりに",
+  "text": "花（はな）はさかりに、月（つき）はくまなきをのみ見る（みる）ものかは。雨（あめ）に対ひ（むかい）て月（つき）を恋ひ（こい）、垂れこめ（たれこめ）て春（はる）の行衛（ゆくえ）知らぬ（しらぬ）も、なほあはれに情深し（なさけふかし）。",
+  "source": "兼好法師（けんこうほうし）『徒然草（つれづれぐさ）』第百三十七段（だいひゃくさんじゅうしちだん）（1330年頃（ねんごろ））",
+  "translation": "樱花难道只该看盛开之时，月亮只该看毫无遮蔽的满月吗？对着雨天思念看不见的月亮，闭门不出、不知春天已悄然逝去，这样反而更有情致、更加动人。",
+  "note": "这是『徒然草（つれづれぐさ）』最有名的段落之一，体现日本中世“不完全之美”的审美：未开的花、将落的花、被云遮住的月，比圆满之物更能引人遐思。「〜ものかは」是反语，意为“难道…吗（不是的）”。读音要点：「対ひ（むかい）」古文写作「むかひ」，现代读むかい；「恋ひ（こい）」同理；「行衛（ゆくえ）」是「行方（ゆくえ）」的旧写法；「なほ」读なお；「あはれ」读あわれ。年末岁尾，正好用这段话提醒自己：没做完、不圆满的一年，也自有它的味道。",
+  "grammar": {
+   "pattern": "〜もさることながら",
+   "meaning": "“…自不必说，（更重要的是）…”，先承认前项当然重要，再强调后项更值得一提，多用于正式场合。接续：名词＋もさることながら。注意后项常带「も」「が大切（たいせつ）だ」等表示更进一步的说法。",
+   "examples": [
+    "この店（みせ）は味（あじ）もさることながら、店員（てんいん）の接客（せっきゃく）が素晴らしい（すばらしい）。（这家店味道自不必说，店员的服务更是出色。）",
+    "試験（しけん）の結果（けっか）もさることながら、毎日（まいにち）続けた（つづけた）努力（どりょく）に意味（いみ）がある。（考试结果固然重要，每天坚持的努力更有意义。）",
+    "年末（ねんまつ）は仕事（しごと）の忙しさ（いそがしさ）もさることながら、寒さ（さむさ）で体調（たいちょう）を崩し（くずし）やすい。（年底工作忙自不用说，还容易因为天冷而身体不适。）"
+   ]
+  }
+ },
+ "zh": {
+  "title": "问刘十九",
+  "text": "绿蚁新醅酒，红泥小火炉。晚来天欲雪，能饮一杯无？",
+  "source": "《全唐诗》白居易《问刘十九》",
+  "translation": "新酿的米酒还没过滤，浮着绿色的酒渣，红泥砌成的小火炉烧得正旺。傍晚天色阴沉，眼看就要下雪了，你能来和我喝一杯吗？",
+  "note": "记忆要点：前两句是两个名词短语，一“酒”一“炉”，绿与红颜色对照；第三句写天气“欲雪”，营造寒冷氛围；末句一问，把温暖与邀请都落在朋友身上。“绿蚁”指新酒表面浮起的细小绿色泡沫，“醅”是未过滤的酒，“无”是句末疑问词，相当于“吗”。全诗只有二十字，冬夜读来格外暖心，可以试着把它发给想约的朋友。"
+ },
+ "en": {
+  "topic": "Holiday music and Christmas songs",
+  "intro": "A few days before Christmas, holiday songs are playing everywhere, so asking about favorite tunes is an easy and cheerful conversation starter.",
+  "openers": [
+   "Do you have a favorite holiday song, or do they all start to sound the same by now?",
+   "When do you think it's okay to start playing Christmas music?",
+   "Is there a song that instantly takes you back to your childhood holidays?"
+  ],
+  "phrases": [
+   "get stuck in my head — （歌）在脑子里挥之不去",
+   "on repeat — 单曲循环",
+   "sing along — 跟着一起唱",
+   "a classic — 经典老歌",
+   "put me in the holiday mood — 让我有了过节的感觉"
+  ],
+  "dialogue": [
+   "A: Every store I walk into is playing the same three Christmas songs.",
+   "B: I know! One of them has been stuck in my head all week.",
+   "A: Which one?",
+   "B: An old classic my mom always played. I've honestly had it on repeat.",
+   "A: Ha, I get it. A good holiday song really puts me in the holiday mood.",
+   "B: Same. Let's make a playlist and sing along on Christmas Eve."
+  ]
+ },
+ "neijing": {
+  "index": 20,
+  "total": 162,
+  "chapter": "素问 · 三部九候论篇第二十",
+  "text": "天地之至数，始于一，终于九焉。一者天，二者地，三者人，因而三之，三三者九，以应九野。故人有三部，部有三候，以决死生，以处百病，以调虚实，而除邪疾。",
+  "translation": "天地间最根本的数，从一开始，到九终止。一代表天，二代表地，三代表人；把天、地、人再各分为三，三三得九，以对应大地的九个分野。所以人体诊脉分上、中、下三部，每部又有天、地、人三候，用来判断生死、处理各种疾病、调和虚实，从而祛除病邪。",
+  "points": [
+   "“三部九候”是古代全身遍诊法：头面为上部、手为中部、足为下部，每部各取天、地、人三处诊脉。",
+   "本篇以“天地人”三才和“九野”来类比人体，体现《内经》天人相应的思想。",
+   "诊断的目的落在“调虚实”：实者泻之，虚者补之，与后世寸口诊脉法相互补充。",
+   "篇中强调要比较各部脉象是否协调一致，某一处独大、独小、独疾、独迟都提示有病。"
+  ],
+  "practice": "今天找一个安静的时候，静坐一分钟，把手指轻放在手腕内侧感受自己的脉搏，留意它的快慢和节律，借此体会“三部九候”中“察其协调”的意思；如有明显不适请咨询医生。"
+ }
+}
