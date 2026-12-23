@@ -1,23 +1,14 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "items": [
   {
-   "name": "每天两组深蹲",
+   "name": "每天快走到微喘",
    "cat": "运动",
-   "desc": "今天做2组、每组8个深蹲（组间休息60到90秒），动作慢一点、膝盖对准脚尖；状态差的日子也至少做完这两组，做到就打卡。",
-   "why": "人物：奥运400米栏冠军莎莉·甘奈尔（Sally Gunnell）在12月21日的专访里说，她现在每周做三次力量训练，新手可以从2组8个深蹲开始；她给自己的规矩是绝不连续两天以上不练，因为一到第三天信心就会掉下来。",
-   "source": "Woman & Home",
-   "url": "https://www.womanandhome.com/health-wellbeing/fitness/olympian-sally-gunnell-exclusive-interview/",
-   "tag": "人物访谈"
-  },
-  {
-   "name": "观察情绪不接收",
-   "cat": "心理",
-   "desc": "今天遇到别人发脾气或抱怨时，在心里给对方的情绪“套上一个画框”，提醒自己“这是他的情绪，不是我的”，先观察、不跟着激动，做到一次就打卡。",
-   "why": "人物：美国播客主持人 Mel Robbins 在12月19日发布的年度合集里，收录了耶鲁情绪智力中心主任 Marc Brackett 的建议——面对他人的情绪要“观察而不吸收”，想象在对方的情绪外面放一个画框，就不容易被带着走。",
-   "source": "The Mel Robbins Podcast",
-   "url": "https://www.melrobbins.com/episode/episode-471/",
-   "tag": "人物访谈"
+   "desc": "今天穿暖和、喝点水，找一段时间快走至少10分钟，速度以能说话但有点喘为准；大餐后先歇一会儿再走，走完就打卡。",
+   "why": "热点：美联社12月19日的报道提到，研究显示每年12月到1月心脏病等心血管问题会增加5%到10%（俗称“圣诞冠心病”）。美国心脏协会主席、杜克大学心内科主任 Manesh Patel 建议节日期间也保持规律活动，比如全家一起快走，并说如果走完没有“一点点喘”，说明强度还不够；同时注意保暖、补水、饱餐后稍等再动。",
+   "source": "FOX 5 DC（美联社报道）",
+   "url": "https://www.fox5dc.com/news/christmas-coronary-protecting-heart-from-holiday-winter-worries",
+   "tag": "热点话题"
   }
  ]
 }
