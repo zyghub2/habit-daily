@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-26",
+ "ja": {
+  "kind": "名段",
+  "title": "晦日（つごもり）の夜（よ）",
+  "text": "晦日（つごもり）の夜（よ）、いたう闇き（くらき）に、松（まつ）どもともして、夜半（よなか）過ぐる（すぐる）まで、人（ひと）の門（かど）叩き（たたき）走り（はしり）ありきて、何事（なにごと）にかあらん、ことことしくののしりて、足（あし）を空（そら）にまどふが、暁（あかつき）がたより、さすがに音（おと）なくなりぬるこそ、年（とし）の名残（なごり）も心細けれ（こころぼそけれ）。",
+  "source": "兼好法師（けんこうほうし）『徒然草（つれづれぐさ）』第十九段（だいじゅうくだん）（1330年頃（ねんごろ））",
+  "translation": "除夕之夜，天色漆黑，人们点着松明火把，直到过了半夜还在挨家挨户敲门奔走，不知在忙些什么，大声嚷嚷，慌得脚不沾地；可到了拂晓时分，终究渐渐没了声响——这时才真让人觉得旧年的余韵令人怅然。",
+  "note": "第十九段（だいじゅうくだん）是『徒然草（つれづれぐさ）』里著名的“四季段”，从春写到冬，这一句写的是年末最后一夜：前半连用「ともして」「走り（はしり）ありきて」「ののしりて」「まどふが」，一口气铺陈出喧闹忙乱，后半「さすがに音（おと）なくなりぬる」骤然转静，动静对比把“年（とし）の名残（なごり）”的寂寥衬托出来。语法与读音：「晦日（つごもり）」指月末最后一天，这里是除夕；「いたう」是「いたく」的音便，读作「いとう」；「ののしる」古义是大声吵嚷，不是“骂人”；「まどふ」读作「まどう」；「こそ〜心細けれ（こころぼそけれ）」为係り結び（かかりむすび），以已然形结尾。年末大扫除、忙年货的时节读来格外应景。",
+  "grammar": {
+   "pattern": "〜が早いか",
+   "meaning": "“刚一……就立刻……”，表示前一个动作刚发生，几乎同时就出现后一个动作，带有惊讶、动作迅速的语感，多用于叙述已发生的事（后句常为过去式），书面色彩较强。接续：动词辞书形／た形＋が早いか。后句一般不接说话人的意志、命令或请求。近义的「〜や否や（やいなや）」「〜なり」。",
+   "examples": [
+    "玄関（げんかん）のドアを開ける（あける）が早い（はやい）か、子ども（こども）たちは片付い（かたづい）た部屋（へや）に駆け込ん（かけこん）だ。（门刚一打开，孩子们就冲进了收拾好的房间。）",
+    "年末（ねんまつ）セールの開始（かいし）を告げる（つげる）アナウンスが流れる（ながれる）が早い（はやい）か、客（きゃく）が売り場（うりば）に殺到（さっとう）した。（宣布年末大促开始的广播一响，顾客就蜂拥到了卖场。）",
+    "彼（かれ）は布団（ふとん）に入る（はいる）が早い（はやい）か、いびきをかき始め（はじめ）た。（他刚钻进被窝，就打起呼噜来了。）"
+   ]
+  }
+ },
+ "zh": {
+  "title": "为学日益，为道日损",
+  "text": "为学日益，为道日损。损之又损，以至于无为。无为而无不为。取天下常以无事，及其有事，不足以取天下。",
+  "source": "《道德经》第四十八章",
+  "translation": "求学问，是一天天增加知识；求大道，是一天天减少欲念和妄为。减少再减少，一直到达“无为”的境界。能做到无为，就没有什么做不成的。治理天下要常常不去生事扰民，如果总是多事折腾，就不足以治理好天下。",
+  "note": "记忆要点：开头“益—损”一组反义对举，先记“学日益、道日损”；中间用顶真接力：“损之又损→以至于无为→无为而无不为”，一环扣一环；最后两句“常以无事／及其有事”又是一正一反。“无为”不是什么都不做，而是不妄为、不多余地折腾。年末盘点时正好用：书和技能可以“日益”，杂物、杂念和无谓的安排则要“日损”。"
+ },
+ "en": {
+  "topic": "Boxing Day and the post-Christmas slowdown",
+  "intro": "The day after Christmas is a classic chat topic — sales, returns, leftovers, and that slow 'what day is it?' feeling before New Year's.",
+  "openers": [
+   "Did you brave any of the after-Christmas sales today?",
+   "Are you back at work this week, or are you off until New Year's?",
+   "What's the best leftover you've had since Christmas?"
+  ],
+  "phrases": [
+   "return an unwanted gift — 退掉不想要的礼物",
+   "exchange it for a different size — 换个尺码",
+   "the days between Christmas and New Year blur together — 圣诞到新年之间的日子过得昏天黑地",
+   "take it easy — 放松一下，悠着点",
+   "get back into the swing of things — 重新进入状态"
+  ],
+  "dialogue": [
+   "A: Hey, did you go to any of the after-Christmas sales?",
+   "B: Just one store. I had to return a sweater — it was way too big, so I exchanged it for a smaller size.",
+   "A: Smart. I'm avoiding the malls completely and just taking it easy at home.",
+   "B: Honestly, I don't even know what day it is. The days between Christmas and New Year always blur together.",
+   "A: Same here. I'll have to get back into the swing of things next week.",
+   "B: Let's enjoy the slow days while they last."
+  ]
+ },
+ "neijing": {
+  "index": 23,
+  "total": 162,
+  "chapter": "素问 · 宣明五气篇第二十三",
+  "text": "五劳所伤：久视伤血，久卧伤气，久坐伤肉，久立伤骨，久行伤筋，是谓五劳所伤。",
+  "translation": "五种过度劳累造成的损伤：长时间用眼会耗伤血，长时间躺卧会损伤气，长时间久坐会损伤肌肉，长时间站立会损伤骨骼，长时间行走会损伤筋，这就叫“五劳所伤”。",
+  "points": [
+   "本篇“宣明五气”，即阐明五脏之气的规律，用“五入、五恶、五藏、五主、五劳”等条目把五味、五脏、病变一一对应，是一篇纲要式的篇章。",
+   "“五劳所伤”的核心是一个“久”字：任何姿势或动作本身无害，持续过度才会伤身，强调动静交替。",
+   "按五脏对应：久视伤血（肝藏血）、久卧伤气（肺主气）、久坐伤肉（脾主肉）、久立伤骨（肾主骨）、久行伤筋（肝主筋）。",
+   "“久视伤血”常被用来提醒现代人长时间看屏幕要注意用眼休息。"
+  ],
+  "practice": "今天给自己定个“换姿势”规则：每坐或看屏幕约45分钟，就起身走动两三分钟、望望远处；假期里也别整天躺着，躺久了就起来活动一下。"
+ }
+}

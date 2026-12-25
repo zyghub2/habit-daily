@@ -1,13 +1,22 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "items": [
   {
-   "name": "每天去一个第三空间",
-   "cat": "社交",
-   "desc": "今天离开家和单位，去一个“第三空间”待至少20分钟——咖啡馆、图书馆、健身房、公园或社区活动室都行，最好每天固定时间去，和那里的人打个招呼再打卡。",
-   "why": "热点：Fox News 12月24日报道，密歇根大学追踪410名一年级住院医师、分析近1.9万天的手机定位数据，发现在家和工作之外的“第三空间”待得越久、去的地方越多，当天晚些时候心情明显更好，而步数和户外光照只能解释其中19%–28%的效果；萨特健康脑健康中心的 Armen Moughamian 医生也认为减少社会孤立、保持固定的社交活动有助于健康老化。",
-   "source": "Fox News",
-   "url": "https://www.foxnews.com/health/everyday-habit-outside-home-work-missing-key-healthy-aging",
+   "name": "每天记录饮酒量",
+   "cat": "饮食",
+   "desc": "年末聚会多，今天起每喝一杯就在手机备忘录或App里记下杯数和种类，睡前看一眼总数，并给第二天早上的精神状态打个分。",
+   "why": "热点：StudyFinds 12月22日报道，BMC Research Notes 一项研究分析了英国 Drink Less App 约1.4万名想少喝酒的用户、50多万条日记，发现圣诞期间（12月15日至1月1日）人均每天多喝约1.4单位酒，次日心情、效率、头脑清醒度和睡眠评分都下降，元旦当天宿醉最重；研究者认为“第二天状态变差”比长期健康警告更能促使人少喝。",
+   "source": "StudyFinds",
+   "url": "https://studyfinds.com/holiday-drinking-jumps-1-4-units-a-day-worst-hangovers-hit-new-years-day/",
+   "tag": "热点话题"
+  },
+  {
+   "name": "步数之外问感受",
+   "cat": "数字健康",
+   "desc": "每天看运动手环或手机步数时，先问自己一句“今天身体真实感觉如何”，把数字当参考而不是命令；没达标也不自责，按身体状态决定要不要补走。",
+   "why": "热点：StudyFinds 12月24日报道，诺丁汉特伦特大学等在《Critical Public Health》发表访谈研究，30名长期佩戴 Fitbit 的英国用户中，有人因忘戴手环、步数没达标而“整个周末都毁了”；而那些会质疑数字、把手环当“助手”而非“专家”的人，受到的负面影响明显更小。",
+   "source": "StudyFinds",
+   "url": "https://studyfinds.com/fitbit-step-goals-guilt/",
    "tag": "热点话题"
   }
  ]
