@@ -1,13 +1,13 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "items": [
   {
-   "name": "边看电视边动腿",
-   "cat": "运动",
-   "desc": "坐着看电视、窝在暖桌里或排队时，顺手做抬腿、踮脚、收腹等小动作，每天累计约10分钟。",
-   "why": "热点：CBC电视台12月27日播出的《健康カプセル！ゲンキの時間》年末特辑以“正月发胖”为主题，请肥胖治疗、骨骼肌肉和营养方面的专家介绍了坐着、在暖桌里、排队参拜时都能做的“ながら（边做边练）”运动。",
-   "source": "エンタメラッシュ（CBCテレビ）",
-   "url": "https://entamerush.jp/731700/",
+   "name": "每天少喝一杯甜饮",
+   "cat": "饮食",
+   "desc": "把每天一杯含糖饮料（果汁饮料、奶茶、甜咖啡等）换成白水、无糖茶或气泡水，记下今天换掉了几杯。",
+   "why": "热点：医生 Laurie Marbas 12月26日的《Science Bites》介绍了刚发表在《Public Health Nutrition》上的美国阿巴拉契亚地区研究：210名成人参加为期18个月的干预后，喝含糖饮料的习惯评分明显下降，说明靠小步替换就能慢慢改掉甜饮习惯。",
+   "source": "Science Bites（The Habit Healers, Substack）",
+   "url": "https://drlauriemarbas.substack.com/p/your-daily-science-bites-for-december-219",
    "tag": "热点话题"
   }
  ]
