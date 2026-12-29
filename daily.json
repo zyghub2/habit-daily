@@ -1,13 +1,13 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "items": [
   {
-   "name": "每天少喝一杯甜饮",
+   "name": "每餐加一份蔬菜豆类",
    "cat": "饮食",
-   "desc": "把每天一杯含糖饮料（果汁饮料、奶茶、甜咖啡等）换成白水、无糖茶或气泡水，记下今天换掉了几杯。",
-   "why": "热点：医生 Laurie Marbas 12月26日的《Science Bites》介绍了刚发表在《Public Health Nutrition》上的美国阿巴拉契亚地区研究：210名成人参加为期18个月的干预后，喝含糖饮料的习惯评分明显下降，说明靠小步替换就能慢慢改掉甜饮习惯。",
-   "source": "Science Bites（The Habit Healers, Substack）",
-   "url": "https://drlauriemarbas.substack.com/p/your-daily-science-bites-for-december-219",
+   "desc": "每顿饭至少配一份蔬菜或豆类（如一盘青菜、一碗豆腐汤），再把部分白米白面换成全谷物，少放糖和盐。",
+   "why": "热点：美联社年终盘点2026年五花八门的健康潮流（加蛋白、冷藏碳水、镁补充剂、牛油护肤等），结论是多数捷径证据不足，最可靠的仍是基本功——睡好、运动、动脑，饮食以蔬果、豆类、坚果、全谷物为主，少糖少盐。",
+   "source": "Associated Press（Times Leader 转载）",
+   "url": "https://www.timesleader.com/news/1773037/a-guide-to-the-sometimes-strange-health-advice-you-may-have-seen-in-2026",
    "tag": "热点话题"
   }
  ]
