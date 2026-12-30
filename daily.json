@@ -1,14 +1,23 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "items": [
   {
-   "name": "每餐加一份蔬菜豆类",
-   "cat": "饮食",
-   "desc": "每顿饭至少配一份蔬菜或豆类（如一盘青菜、一碗豆腐汤），再把部分白米白面换成全谷物，少放糖和盐。",
-   "why": "热点：美联社年终盘点2026年五花八门的健康潮流（加蛋白、冷藏碳水、镁补充剂、牛油护肤等），结论是多数捷径证据不足，最可靠的仍是基本功——睡好、运动、动脑，饮食以蔬果、豆类、坚果、全谷物为主，少糖少盐。",
-   "source": "Associated Press（Times Leader 转载）",
-   "url": "https://www.timesleader.com/news/1773037/a-guide-to-the-sometimes-strange-health-advice-you-may-have-seen-in-2026",
+   "name": "固定时间上床",
+   "cat": "睡眠作息",
+   "desc": "给自己定一个上床时间（如23:00），提前15分钟放下手机、调暗灯光，周末也尽量相差不超过1小时。",
+   "why": "热点：Patch 年末报道引用 Forbes Health 调查，“改善睡眠”进入 2027 新年决心前三，另一项调查显示“熬夜太晚”是美国人最想戒掉的习惯；而去年的决心平均只撑了3.7个月，所以目标要小而具体。",
+   "source": "Patch",
+   "url": "https://patch.com/us/across-america/new-year-s-resolutions-2027-how-make-them-stick",
    "tag": "热点话题"
+  },
+  {
+   "name": "每天出门散散步",
+   "cat": "运动",
+   "desc": "不求快、不求远，每天找个固定时段出门走15–20分钟，能约上家人朋友一起更好。",
+   "why": "人物：90岁的新泽西读者 Herb Mordkoff 在 Patch 的新年专题里说，他的新年决心就是“尽量一直走下去”，并建议定合理的小目标、多参加和别人一起的爱好。",
+   "source": "Patch",
+   "url": "https://patch.com/us/across-america/new-year-s-resolutions-2027-how-make-them-stick",
+   "tag": "人物访谈"
   }
  ]
 }
