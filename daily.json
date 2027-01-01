@@ -1,22 +1,22 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "items": [
   {
-   "name": "新习惯挂在旧习惯后",
-   "cat": "效率",
-   "desc": "给新年想养成的习惯找一个每天必做的“锚点”，比如刷完牙就做10个深蹲、倒咖啡时就喝一杯水，并在完成后打个勾记下小进步。",
-   "why": "人物：迪拜 Medcare Camali Clinic 的咨询师、认知行为治疗师 Carolyn Yaffe 在 Gulf News 的新年专题中建议，把新习惯接在日常已有的活动之后，记录进展、留意小胜利；偶尔漏掉一次也不算失败。",
-   "source": "Gulf News",
-   "url": "https://gulfnews.com/uae/health/why-your-new-year-health-resolutions-fail-and-how-to-get-them-right-in-2027-1.500796083",
+   "name": "每天读一篇长文",
+   "cat": "学习",
+   "desc": "每天留出20–30分钟，不看摘要、不开AI总结，完整读完一篇长文章或一章书。",
+   "why": "人物：Autodesk首席可持续发展官Joe Speicher说，为了对抗依赖AI带来的“认知投降”，他在2027年要把长篇阅读重新带回生活。",
+   "source": "Fortune",
+   "url": "https://fortune.com/2027/01/01/execs-mars-bcg-hr-blcok-reveal-bringing-into-2027-smarter-ai-habits-430-am-morning-routine-human-connection/",
    "tag": "人物访谈"
   },
   {
-   "name": "每天联系一位朋友",
-   "cat": "社交",
-   "desc": "每天给一位朋友或家人发条消息、打个电话或约见面，哪怕只聊两三句，也算完成。",
-   "why": "热点：新年决心话题升温，WCAX 12月28日的报道里，达特茅斯希区柯克医疗中心的临床健康心理学家 Sivan Rotenberg 建议只挑“比现在多走一小步”的一件事来做，并指出多和朋友联络本身就可以是健康目标。",
-   "source": "WCAX",
-   "url": "https://www.wcax.com/2026/12/28/how-make-your-new-years-health-resolution-stick/",
+   "name": "把戒掉改成开始",
+   "cat": "心理",
+   "desc": "把“不再做某事”的目标改写成“每天做一件新事”（如不说“少刷手机”，而是“睡前读10页书”），偶尔漏一天照常继续。",
+   "why": "热点：斯德哥尔摩大学发表于PLOS One的一年追踪研究发现，近六成人坚持了新年目标；“开始新行为”的成功率（61%）高于“戒掉旧行为”（56%），偶尔中断影响不大。",
+   "source": "ScienceDaily（斯德哥尔摩大学）",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
    "tag": "热点话题"
   }
  ]

@@ -1,0 +1,64 @@
+{
+ "date": "2027-01-02",
+ "ja": {
+  "kind": "名段",
+  "title": "日本（にほん）より頭（あたま）の中（なか）のほうが広い（ひろい）",
+  "text": "「熊本（くまもと）より東京（とうきょう）は広い（ひろい）。東京（とうきょう）より日本（にほん）は広い（ひろい）。日本（にほん）より……」でちょっと切っ（きっ）たが、三四郎（さんしろう）の顔（かお）を見る（みる）と耳（みみ）を傾け（かたむけ）ている。「日本（にほん）より頭（あたま）の中（なか）のほうが広い（ひろい）でしょう」と言っ（いっ）た。「とらわれちゃだめだ。」",
+  "source": "夏目漱石（なつめそうせき）『三四郎（さんしろう）』（1908）",
+  "translation": "“东京比熊本大，日本比东京大，比日本……”他说到这里稍稍一顿，看三四郎正侧耳倾听，便接着说：“比日本更大的，是人的头脑里面吧。”“可不能被束缚住啊。”",
+  "note": "出自第一章（だいいっしょう）：从熊本（くまもと）上京（じょうきょう）的青年三四郎（さんしろう）在火车上遇到一位留胡子的男子（后来知道是广田先生（ひろたせんせい）），对方用层层递进的比较句把视野从地方、国家一直推到“头脑”，最后一句点题：心胸比任何地理空间都广阔。修辞上「AよりBは広い（ひろい）」反复三次形成阶梯，第三次故意中断（……），制造悬念。易错读音：「傾け（かたむけ）」不读「けいけ」；「三四郎（さんしろう）」的「四」读「し」。新年伊始读来，正好提醒自己别被旧框框困住。",
+  "grammar": {
+   "pattern": "〜てからというもの（は）",
+   "meaning": "自从……以后（就一直）。强调以某事为契机，之后状态发生了明显且持续的变化，后句多为持续的状态或习惯，带有感慨语气。接续：动词て形＋からというもの（は）。",
+   "examples": [
+    "毎朝（まいあさ）走る（はしる）ようになってからというもの、体調（たいちょう）がすこぶるいい。（自从每天早上跑步以后，身体状况一直特别好。）",
+    "スマホを寝室（しんしつ）に持ち込ま（もちこま）なくなってからというもの、夜（よる）ぐっすり眠れる（ねむれる）ようになった。（自从不把手机带进卧室以后，晚上就能睡得很沉了。）",
+    "祖母（そぼ）が亡くなっ（なくなっ）てからというもの、母（はは）は毎週（まいしゅう）欠かさず（かかさず）墓参り（はかまいり）に行っ（いっ）ている。（自从祖母去世以后，母亲每周都去扫墓，从不间断。）"
+   ]
+  }
+ },
+ "zh": {
+  "title": "善行无辙迹",
+  "text": "善行无辙迹，善言无瑕谪，善数不用筹策，善闭无关楗而不可开，善结无绳约而不可解。",
+  "source": "《道德经》第二十七章",
+  "translation": "善于行走的人不留车辙足迹，善于言谈的人没有可挑剔的过失，善于计算的人不用算筹，善于关闭的人不用门闩却让人打不开，善于捆缚的人不用绳索却让人解不开。",
+  "note": "五个“善……”排比，核心是“不着痕迹”：真正的高手顺其自然，不靠外在工具和手段。记忆时抓住五组对应：行—辙迹、言—瑕谪、数—筹策、闭—关楗、结—绳约。“谪”读zhé，“楗”读jiàn。本章后文引出“圣人常善救人，故无弃人”。"
+ },
+ "en": {
+  "topic": "Easing back into routine after the New Year break",
+  "intro": "The first weekend of the year is a good time to chat about getting back to normal life after the holidays.",
+  "openers": [
+   "Are you ready to go back to work or school next week?",
+   "What's the hardest part of getting back into your routine after the holidays?",
+   "Did you do anything relaxing over the break that you want to keep doing?"
+  ],
+  "phrases": [
+   "back to the grind — 回到日常忙碌中",
+   "ease back into something — 慢慢重新适应某事",
+   "shake off the holiday slump — 摆脱假期后的懒散状态",
+   "my sleep schedule is all over the place — 我的作息完全乱了",
+   "take it one day at a time — 一天一天慢慢来"
+  ],
+  "dialogue": [
+   "A: I can't believe the holidays are almost over. It's back to the grind on Monday.",
+   "B: Same here. My sleep schedule is all over the place after staying up so late.",
+   "A: I'm trying to go to bed a bit earlier each night this weekend to fix it.",
+   "B: That's smart. I'm just going to ease back into things and take it one day at a time.",
+   "A: Sounds like a plan. Maybe a long walk tomorrow will help us shake off the holiday slump."
+  ]
+ },
+ "neijing": {
+  "index": 30,
+  "total": 162,
+  "chapter": "素问 · 阳明脉解篇第三十",
+  "text": "黄帝问曰：足阳明之脉病，恶人与火，闻木音则惕然而惊，钟鼓不为动，闻木音而惊何也？愿闻其故。岐伯对曰：阳明者，胃脉也，胃者，土也，故闻木音而惊者，土恶木也。",
+  "translation": "黄帝问：足阳明经脉发病时，病人厌恶见人和火，听到木头的声音就惊恐不安，而钟鼓之声却不为所动，为什么听到木音会受惊？想听听其中缘故。岐伯答：足阳明是胃的经脉，胃在五行属土，听到木音而惊，是因为土怕木（木克土）。",
+  "points": [
+   "足阳明经属胃，胃在五行中属土，本篇专门解释阳明经病的各种表现。",
+   "用五行相克（木克土）解释“闻木音而惊”，是《内经》取象比类思维的典型例子。",
+   "篇中还说阳明主肉、多气多血，邪气入侵易发热，热甚则恶火。",
+   "“四肢者，诸阳之本也”也出自本篇，说明阳气盛于四肢。"
+  ],
+  "practice": "新年假期大吃大喝后，今天让胃“休息”一下：三餐定时、七八分饱，多选温热清淡的食物，少吃油炸和冰冷。"
+ }
+}
